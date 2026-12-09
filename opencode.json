@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "figcraft": {
+        "type": "local",
+        "command": [
+          "flatpak",
+          "run",
+          "--filesystem=/home/daryl/Projects/FitBuddy",
+          "--command=figcraft-cli",
+          "ai.storyteller.figcraft",
+          "mcp",
+          "--headless",
+          "--automation-read-root",
+          "/home/daryl/Projects/FitBuddy",
+          "--automation-write-root",
+          "/home/daryl/Projects/FitBuddy"
+        ]
+      }
+    }
+  }
+}
