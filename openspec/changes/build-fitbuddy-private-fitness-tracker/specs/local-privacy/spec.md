@@ -41,3 +41,18 @@ The system SHALL allow the user to delete individual fitness records and their a
 #### Scenario: User deletes a measurement with photos
 - **WHEN** the user confirms deletion of a measurement
 - **THEN** the measurement and its attached photos are removed from FitBuddy's local storage
+
+#### Scenario: User deletes a completed workout
+- **WHEN** the user confirms deletion of a completed session
+- **THEN** the session and its attached workout photos are removed without changing routines or other sessions
+
+### Requirement: User can delete all local FitBuddy data
+The system SHALL provide a clearly labeled confirmation flow before deleting all locally stored FitBuddy data.
+
+#### Scenario: User cancels deleting all data
+- **WHEN** the user cancels the delete-all confirmation
+- **THEN** FitBuddy leaves all local records and photos unchanged
+
+#### Scenario: User confirms deleting all data
+- **WHEN** the user confirms the delete-all action
+- **THEN** FitBuddy removes all locally stored personal profile data, preferences, measurements, attached photos, custom exercises, routines, and workout sessions while retaining the bundled exercise catalog

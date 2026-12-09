@@ -11,7 +11,7 @@ FitBuddy is a private, Android-first fitness tracker built with Expo and React N
 - Keep source code and technical documentation in English. Store localized UI copy in locale resources.
 - Keep FigCraft designs and prototypes in `designs/`.
 
-The selected visual direction is **Impulso**. The [detailed FigCraft prototype](designs/FitBuddy-UX-Concepts.figcraft) is awaiting user approval before UI implementation begins.
+The selected visual direction is **Impulso**. The [detailed FigCraft prototype](designs/FitBuddy-UX-Concepts-Reviewed-Image-Viewer-Components.figcraft) is in review; UI implementation will begin only after the design is approved.
 
 ## Exercise catalog source
 

@@ -18,11 +18,15 @@ The system SHALL let the user initiate a password-protected JSON backup whose fi
 - **THEN** FitBuddy does not create or transmit a backup file
 
 ### Requirement: Backup contains portable user data and attached photos
-The system SHALL include the user's measurements, profile inputs used by FitBuddy, routines, custom exercises, workout sessions, settings required to interpret those records, and attached progress photos in the encrypted payload.
+The system SHALL include the user's measurements, profile inputs used by FitBuddy, routines, custom exercises, workout sessions, settings required to interpret those records, and referenced progress and workout photos in the encrypted payload.
 
 #### Scenario: User exports measurements with progress photos
 - **WHEN** the user exports data containing front, side, or back photos
 - **THEN** FitBuddy includes compressed photo content and its measurement and angle references in the encrypted payload
+
+#### Scenario: User exports sessions with workout photos
+- **WHEN** the user exports data containing photos attached to workout reports
+- **THEN** FitBuddy includes compressed photo content and its session references in the encrypted payload
 
 #### Scenario: User exports credentials or diagnostics preferences
 - **WHEN** the backup is created
